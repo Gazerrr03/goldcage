@@ -152,6 +152,8 @@ cp proxy/sing-box.json.example proxy/sing-box.json
 >
 > **桌面图标**：第一次启动成功后，脚本会在桌面放一个「GoldCage 金丝笼」图标（Mac 上是一个小程序，Windows 上是浏览器快捷方式）。双击它直接用 Chrome（Windows 上没有 Chrome 时用 Edge）的独立窗口打开 `http://127.0.0.1:3000`，不经过脚本。容器常驻后台，所以请把 Docker Desktop 设成开机自启（Settings → General → Start Docker Desktop when you sign in）。端口或项目位置变了，下次启动会自动更新图标；把图标删掉后，脚本不会再放回来；作者自用时不放图标。
 
+**本分支可选功能**　如果已有固定 IPv4 的 SOCKS5 账号，可在首次启动成功后按[固定出口与检查](docs/isp-exit.md)配置并核对容器实际使用的地址。
+
 ### 3. 构建并启动
 
 手动部署时，先在 `.env` 里给 `BOX_HOSTNAME` 填一个像真实电脑的名字（例如 `maya-desktop`，不要用别人也会用的固定值）。双击 `mac/start.command` 会自动生成。
